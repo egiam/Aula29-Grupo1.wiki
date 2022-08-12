@@ -1,1 +1,2 @@
-Agregar
+Consideramos que tuvimos una comunicación acorde, hubo falencias, pero estuvo bastante adecuada en todos los trabajos. La forma de trabajar funciono para este tipo de actividades, se pudo organizar correctamente la mayoría de las cosas y mantenernos en contacto o saber quien hizo algo o no.
+Estaría bueno mejorar la planificación, ya sea de nuestra parte como de parte de la organización y hacer más prácticas personales para adecuarse al entorno de Git y GitHub.
